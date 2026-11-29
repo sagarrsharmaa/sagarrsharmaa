@@ -1,6 +1,6 @@
 # Sagar Sharma
 
-Backend engineer intern at Zuvomo · B.Tech '27 · Node.js, TypeScript, PostgreSQL
+Software engineer intern at Zuvomo · B.Tech '27 · Node.js, TypeScript, PostgreSQL
 
 I like the bugs that only show up in production (race conditions, duplicate
 deliveries, one customer seeing another's data) and building tools that catch them.
