@@ -25,4 +25,4 @@ deliveries, one customer seeing another's data) and building tools that catch th
 ## Stack
 TypeScript · Node.js · Express · Prisma · PostgreSQL · Redis · Python · FastAPI · Docker · GitHub Actions
 
-[LinkedIn](https://www.linkedin.com/in/sagarrsharmaa/) · sagarr2174@gmail.com
+[Portfolio](https://sagarrsharmaa.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sagarrsharmaa/) · sagarr2174@gmail.com
