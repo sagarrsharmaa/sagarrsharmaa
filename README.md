@@ -1,18 +1,28 @@
-# 💫 About Me:
-🔭documentations and project based learning>>>>>><br>🔭i’m currently working on ai chatbot<br>🐧trying to learn and grasp linux<br>📜buried in documentations…:)<br> 
+# Sagar Sharma
 
+Backend engineer intern at Zuvomo · B.Tech '27 · Node.js, TypeScript, PostgreSQL
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/sagar-sharma-505945288/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sagarr2174@gmail.com) 
+I like the bugs that only show up in production (race conditions, duplicate
+deliveries, one customer seeing another's data) and building tools that catch them.
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=flat&logo=powershell&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=flat&logo=go&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=flat&logo=ruby&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=flat&logo=rust&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=flat&logo=anaconda&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=flat&logo=apachekafka) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=react-router&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=flat&logo=web3.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=Flutter&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=flat&logo=apache-tomcat&logoColor=black) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=flat&logo=Apache%20Maven&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=flat&logo=jenkins&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=flat&logo=ansible&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=flat&logo=terraform&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=sagarrsharmaa&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=sagarrsharmaa&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=sagarrsharmaa&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Projects
+- **[deja](https://github.com/sagarrsharmaa/deja)**: deterministic simulation testing for Node/TypeScript.
+  Finds concurrency bugs and replays each one from a single seed. `npm i -D deja-dst`
+- **[assertion-ledger](https://github.com/sagarrsharmaa/assertion-ledger)**: decides which fact an AI agent
+  should trust when company systems disagree. 0% confidently wrong answers on a
+  96-scenario benchmark, vs 50% for naive RAG.
+- **driftfix**: GitHub App that predicts which third-party API changes break your Java
+  code and opens test-verified fix PRs. 10/10 real breaks predicted, 0 false alarms. Demo on request.
 
----
-[![](https://visitcount.itsvg.in/api?id=sagarrsharmaa&icon=0&color=0)](https://visitcount.itsvg.in)
+## Open source (11 merged PRs)
+- **tRPC**: [binary inputs in the Fastify plugin](https://github.com/trpc/trpc/pull/8203) ·
+  [keep the Vary header](https://github.com/trpc/trpc/pull/8216) · [keep Set-Cookie headers](https://github.com/trpc/trpc/pull/8217)
+- **react-resizable-panels**: [#853](https://github.com/bvaughn/react-resizable-panels/pull/853) ·
+  [#855](https://github.com/bvaughn/react-resizable-panels/pull/855) · [#856](https://github.com/bvaughn/react-resizable-panels/pull/856)
+- **recharts** [#8309](https://github.com/recharts/recharts/pull/8309) · **jbang** [#2750](https://github.com/jbangdev/jbang/pull/2750) ·
+  **AM** [#3075](https://github.com/ivan-hc/AM/pull/3075), [#3076](https://github.com/ivan-hc/AM/pull/3076), [#3084](https://github.com/ivan-hc/AM/pull/3084)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Stack
+TypeScript · Node.js · Express · Prisma · PostgreSQL · Redis · Python · FastAPI · Docker · GitHub Actions
+
+[LinkedIn](https://www.linkedin.com/in/sagarrsharmaa/) · sagarr2174@gmail.com
